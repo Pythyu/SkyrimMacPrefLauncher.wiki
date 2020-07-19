@@ -7,5 +7,5 @@
 ## How to compile
 Go to SkyrimMacPrefLauncher/src/appfiles and execute
 ```
-setup.py py2app
+python3 setup.py py2app
 ```
